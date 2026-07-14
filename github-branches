@@ -9,10 +9,18 @@ $ curl -s https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-an
     "protected": false
   },
   {
+    "name": "bug-fix-typo",
+    "commit": {
+      "sha": "5d58a6f42a01f3911f7f804c65b401d5c2771ef4",
+      "url": "https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-and-GitHub/commits/5d58a6f42a01f3911f7f804c65b401d5c2771ef4"
+    },
+    "protected": false
+  },
+  {
     "name": "main",
     "commit": {
-      "sha": "af30b75a2a608a0c72f636ee0e9f7887571a6801",
-      "url": "https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-and-GitHub/commits/af30b75a2a608a0c72f636ee0e9f7887571a6801"
+      "sha": "a4f997fc0deb7f746daf0b63fc3f277a3c036014",
+      "url": "https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-and-GitHub/commits/a4f997fc0deb7f746daf0b63fc3f277a3c036014"
     },
     "protected": false
   }
