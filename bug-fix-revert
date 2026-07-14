@@ -1,0 +1,9 @@
+$ curl -s https://api.github.com/repos/ibm-developer-skills-network/mcino-Introduction-to-Git-and-GitHub/pulls/9294 | grep -A 8 -i "head"
+  "head": {
+    "label": "tushaljadhav:bug-fix-revert",
+    "ref": "bug-fix-revert",
+    "repo": {
+      "id": 1268245427,
+      "node_id": "R_kgDOS5fjsw",
+      "name": "mcino-Introduction-to-Git-and-GitHub",
+      "full_name": "tushaljadhav/mcino-Introduction-to-Git-and-GitHub",
