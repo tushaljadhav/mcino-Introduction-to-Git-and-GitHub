@@ -1,0 +1,19 @@
+$ curl -s https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-and-GitHub/branches
+[
+  {
+    "name": "bug-fix-revert",
+    "commit": {
+      "sha": "c4db10d3081c9317e637ac741ca4499096f8aa2c",
+      "url": "https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-and-GitHub/commits/c4db10d3081c9317e637ac741ca4499096f8aa2c"
+    },
+    "protected": false
+  },
+  {
+    "name": "main",
+    "commit": {
+      "sha": "af30b75a2a608a0c72f636ee0e9f7887571a6801",
+      "url": "https://api.github.com/repos/tushaljadhav/mcino-Introduction-to-Git-and-GitHub/commits/af30b75a2a608a0c72f636ee0e9f7887571a6801"
+    },
+    "protected": false
+  }
+]
